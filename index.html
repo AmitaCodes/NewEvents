@@ -1,0 +1,229 @@
+type EventCard = {
+  id: string;
+  title: string;
+  subtitle: string;
+  image: string;
+  cta: string;
+  badge?: string;
+  categories: string[];
+};
+
+const events: EventCard[] = [
+  {
+    id: 'birthday',
+    title: 'Birthdays',
+    subtitle: 'Find gifts, decor, and party essentials for every age.',
+    image:
+      'https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=1200&q=80',
+    cta: 'Shop birthdays',
+    badge: 'Popular',
+    categories: ['Gifts', 'Decor', 'Party Supplies'],
+  },
+  {
+    id: 'wedding',
+    title: 'Weddings',
+    subtitle: 'Discover registry-ready gifts, guest looks, and keepsakes.',
+    image:
+      'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80',
+    cta: 'Explore weddings',
+    categories: ['Gifts', 'Guest Outfits', 'Home'],
+  },
+  {
+    id: 'moving',
+    title: 'Moving',
+    subtitle: 'Set up a new space with essentials, storage, and decor.',
+    image:
+      'https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80',
+    cta: 'Shop moving',
+    categories: ['Furniture', 'Kitchen', 'Storage'],
+  },
+  {
+    id: 'new-baby',
+    title: 'New Baby',
+    subtitle: 'Shop thoughtful gifts and must-haves for growing families.',
+    image:
+      'https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1200&q=80',
+    cta: 'Browse baby picks',
+    badge: 'New',
+    categories: ['Nursery', 'Feeding', 'Keepsakes'],
+  },
+  {
+    id: 'graduation',
+    title: 'Graduation',
+    subtitle: 'Celebrate milestones with gifts, style, and party ideas.',
+    image:
+      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80',
+    cta: 'See graduation ideas',
+    categories: ['Gifts', 'Fashion', 'Celebration'],
+  },
+  {
+    id: 'anniversary',
+    title: 'Anniversaries',
+    subtitle: 'Find memorable gifts and meaningful ways to celebrate.',
+    image:
+      'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1200&q=80',
+    cta: 'Shop anniversaries',
+    categories: ['Jewelry', 'Personalized', 'Home Decor'],
+  },
+];
+
+export default function LifeEventsProductPage() {
+  return (
+    <div className="min-h-screen bg-white text-neutral-900">
+      <header className="border-b border-neutral-200 bg-white">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+          <div className="flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-red-500 text-sm font-bold text-white">
+              e
+            </div>
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-500">
+                eBay Life Events
+              </p>
+              <h1 className="text-lg font-semibold sm:text-xl">Shop the moments that matter</h1>
+            </div>
+          </div>
+
+          <button className="rounded-full border border-neutral-300 px-4 py-2 text-sm font-medium text-neutral-700 transition hover:border-neutral-400 hover:bg-neutral-50">
+            Start planning
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section className="mx-auto grid max-w-7xl gap-8 px-4 py-8 sm:px-6 lg:grid-cols-12 lg:px-8 lg:py-10">
+          <div className="lg:col-span-7">
+            <div className="inline-flex items-center rounded-full bg-neutral-100 px-3 py-1 text-xs font-medium text-neutral-700">
+              Discover by occasion
+            </div>
+            <h2 className="mt-4 max-w-2xl text-3xl font-bold tracking-tight sm:text-5xl">
+              From birthdays to new homes, make shopping feel effortless.
+            </h2>
+            <p className="mt-4 max-w-2xl text-base leading-7 text-neutral-600 sm:text-lg">
+              Explore curated event collections, standout finds, and ready-to-shop ideas inspired by real life moments.
+            </p>
+
+            <div className="mt-6 flex flex-wrap gap-3">
+              <button className="rounded-full bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700">
+                Browse all events
+              </button>
+              <button className="rounded-full border border-neutral-300 px-5 py-3 text-sm font-semibold text-neutral-800 transition hover:bg-neutral-50">
+                View featured collections
+              </button>
+            </div>
+          </div>
+
+          <div className="lg:col-span-5">
+            <div className="overflow-hidden rounded-3xl border border-neutral-200 bg-neutral-50 shadow-sm">
+              <img
+                src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=1400&q=80"
+                alt="Celebration setup with gifts and decorations"
+                className="h-72 w-full object-cover"
+              />
+              <div className="p-5">
+                <p className="text-sm font-medium text-neutral-500">Featured collection</p>
+                <h3 className="mt-1 text-xl font-semibold">Birthday picks under $50</h3>
+                <p className="mt-2 text-sm leading-6 text-neutral-600">
+                  Thoughtful gifts, fun decor, and easy party add-ons for last-minute planning.
+                </p>
+                <button className="mt-4 rounded-full bg-neutral-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-neutral-700">
+                  Shop now
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8 lg:pb-16">
+          <div className="mb-6 flex items-end justify-between gap-4">
+            <div>
+              <p className="text-sm font-semibold text-neutral-500">Browse life events</p>
+              <h3 className="text-2xl font-bold tracking-tight">Start with an occasion</h3>
+            </div>
+            <a
+              href="#"
+              className="text-sm font-semibold text-blue-600 transition hover:text-blue-700"
+            >
+              See all
+            </a>
+          </div>
+
+          <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+            {events.map((event) => (
+              <article
+                key={event.id}
+                className="group overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+              >
+                <div className="relative">
+                  <img
+                    src={event.image}
+                    alt={event.title}
+                    className="h-56 w-full object-cover transition duration-300 group-hover:scale-[1.02]"
+                  />
+                  {event.badge ? (
+                    <span className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-neutral-900 backdrop-blur">
+                      {event.badge}
+                    </span>
+                  ) : null}
+                </div>
+
+                <div className="p-5">
+                  <div className="flex flex-wrap gap-2">
+                    {event.categories.map((category) => (
+                      <span
+                        key={category}
+                        className="rounded-full bg-neutral-100 px-2.5 py-1 text-xs font-medium text-neutral-600"
+                      >
+                        {category}
+                      </span>
+                    ))}
+                  </div>
+
+                  <h4 className="mt-4 text-xl font-semibold tracking-tight">{event.title}</h4>
+                  <p className="mt-2 text-sm leading-6 text-neutral-600">{event.subtitle}</p>
+
+                  <div className="mt-5 flex items-center justify-between gap-3">
+                    <button className="rounded-full bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-700">
+                      {event.cta}
+                    </button>
+                    <button className="rounded-full border border-neutral-300 px-4 py-2.5 text-sm font-medium text-neutral-700 transition hover:bg-neutral-50">
+                      Save
+                    </button>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="border-t border-neutral-200 bg-neutral-50">
+          <div className="mx-auto grid max-w-7xl gap-6 px-4 py-10 sm:px-6 lg:grid-cols-3 lg:px-8">
+            <div className="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-neutral-200">
+              <p className="text-sm font-semibold text-neutral-500">Curated for you</p>
+              <h4 className="mt-2 text-xl font-semibold">Trending this season</h4>
+              <p className="mt-2 text-sm leading-6 text-neutral-600">
+                Spring weddings, graduation gifts, and move-in essentials buyers are shopping now.
+              </p>
+            </div>
+
+            <div className="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-neutral-200">
+              <p className="text-sm font-semibold text-neutral-500">Bundle ideas</p>
+              <h4 className="mt-2 text-xl font-semibold">Shop complete setups</h4>
+              <p className="mt-2 text-sm leading-6 text-neutral-600">
+                Make it easy to buy across categories with ready-to-shop event bundles.
+              </p>
+            </div>
+
+            <div className="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-neutral-200">
+              <p className="text-sm font-semibold text-neutral-500">Fast start</p>
+              <h4 className="mt-2 text-xl font-semibold">Plan your next event</h4>
+              <p className="mt-2 text-sm leading-6 text-neutral-600">
+                Save events, revisit ideas, and discover products tailored to the moment.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  );
+}
